@@ -2,11 +2,11 @@ pkgname="prometheus_solcast_exporter"
 pkgdesc="Quick and dirty unofficial Prometheus exporter for Solcast's free home solar forecast API"
 url="https://github.com/mossblaser/prometheus_solcast_exporter"
 pkgver="0.0.1"
-pkgrel="3"
+pkgrel="4"
 arch=('any')
 license=('GPL3')
 
-depends=('python-isodate' 'python-requests' 'python-prometheus_client' 'python>=3.13.0' 'python<3.14.0')
+depends=('python-isodate' 'python-requests' 'python-prometheus_client' 'python>=3.14.0' 'python<3.15.0')
 makedepends=('python-setuptools' 'python-build')
 
 source=("https://pypi.io/packages/source/${pkgname::1}/$pkgname/$pkgname-$pkgver.tar.gz"
