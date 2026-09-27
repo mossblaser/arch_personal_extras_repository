@@ -1,8 +1,8 @@
 pkgname="qth_registrar"
 pkgdesc="A Qth Registrar implementation"
 url="https://github.com/mossblaser/qth_registrar"
-pkgver="0.3.0"
-pkgrel="4"
+pkgver="0.3.1"
+pkgrel="0"
 arch=('any')
 license=('GPL2')
 
@@ -10,7 +10,7 @@ depends=('python-qth>=0.7.0' 'python-setuptools' 'python>=3.14.0' 'python<3.15.0
 
 source=("https://pypi.io/packages/source/${pkgname::1}/$pkgname/$pkgname-$pkgver.tar.gz"
         "${pkgname/_/.}.service")
-md5sums=('1321078f27922805c96cd4379a8fe087'
+md5sums=('ed940bb4ff81775c798d51b1f80f6f45'
          '81ba22d9ba7269931a764975dbf52b1b')
 
 build() {
