@@ -1,16 +1,17 @@
 pkgname="mqtt_ws_bridge"
 pkgdesc="Websocket to TCP Bridge for MQTT"
 url="https://github.com/mossblaser/mqtt_ws_bridge"
-pkgver="0.1.1"
-pkgrel="6"
+pkgver="0.1.4"
+pkgrel="0"
 arch=('any')
 license=('GPL2')
 
 depends=('python-websockets>=8.1' 'python-setuptools' 'python>=3.14.0' 'python<3.15.0')
+makedepends=('python-setuptools')
 
 source=("https://pypi.io/packages/source/${pkgname::1}/$pkgname/$pkgname-$pkgver.tar.gz"
         "${pkgname//_/.}.service")
-md5sums=('08f6facaefaed2862e10c0fcb8d4cb68'
+md5sums=('afa2f07e31881f184fb9cf535ee9cd3a'
          '0cb328e269525a999fcfadedf9d29bf5')
 
 build() {

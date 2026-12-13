@@ -1,8 +1,8 @@
 pkgname="qth_panasonic_viera"
 pkgdesc="Qth interface to certain panasonic TVs"
 url="https://github.com/mossblaser/qth_pansonic_viera"
-pkgver="0.2.0"
-pkgrel="5"
+pkgver="0.2.2"
+pkgrel="0"
 arch=('any')
 license=('GPL2')
 
@@ -11,7 +11,7 @@ depends=('python-qth>=0.7.0' 'python-panasonic-viera>=0.1.0' 'python-setuptools'
 source=("https://pypi.io/packages/source/${pkgname::1}/$pkgname/$pkgname-$pkgver.tar.gz"
         "${pkgname}.env"
         "${pkgname//_/.}.service")
-md5sums=('ea714be7b9d714991cacc620cf29d661'
+md5sums=('02cadf430247d62ca8e76a9420fa32e9'
          '6dfa17c52ca6c27b61d3b207d6d7dc81'
          '9f21bf9e14f115e0b13e8113c8292402')
 backup=("etc/${pkgname}.env")
