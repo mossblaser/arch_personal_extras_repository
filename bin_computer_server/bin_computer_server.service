@@ -1,0 +1,18 @@
+[Unit]
+Description=Serves bin timetable collection data
+After=network-online.target
+
+[Install]
+WantedBy=multi-user.target
+
+[Service]
+
+Environment="BIN_COMPUTER_SERVER_HOST=127.0.0.1"
+Environment="BIN_COMPUTER_SERVER_PORT=8296"
+
+Type=simple
+ExecStart=bin-computer-server --host=${BIN_COMPUTER_SERVER_HOST} --port=${BIN_COMPUTER_SERVER_PORT} /etc/bin_computer_server.toml
+Restart=on-failure
+
+User=bin_computer_server
+Group=bin_computer_server
